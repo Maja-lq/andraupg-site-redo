@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <link rel="stylesheet" href="index.html">
+    <link rel="stylesheet" href="style.css">
+     <meta charset="UTF-8">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beställningar</title>
+
+    <script>
+document.addEventListener('DOMContentLoaded', function() {
+  const buttons = document.querySelectorAll('.product button');
+  const count = document.getElementById('count');
+  let total = 0;
+
+  buttons.forEach(button => {
+    button.addEventListener('click', () => {
+      total++;
+      count.textContent = total;
+    });
+  });
+});
+</script>
+
+  </head>
+
+
+  <body>
+ 
+   <nav class="navbar">
+  <div class="left-side">
+    <div class="logo">
+      <a href="index.html"><img src="bjorns logga.jpg" alt="En logga till björns bageri, bakgrunden är mörkbrun med vit text med bara gemena bokstäver som stavar björns"></a>
+    </div>
+     <ul class="navlink">
+      <li><a href="https://bjornskonditori.bagerikonditori.se/278-var-historia">Vår historia</a></li>
+      <li><a href="sida2.html">Beställ</a></li>
+      <li><a href="sida3.html">Kontakt</a></li>
+       <li><a href="https://bjornskonditori.bagerikonditori.se/index.php?option=com_users&view=login&return=aHR0cHM6Ly9iam9ybnNrb25kaXRvcmkuYmFnZXJpa29uZGl0b3JpLnNlL2tvbnRv">Företagskonto</a></li>
+    </ul>
+  </div>
+
+      <!-- Hamburgarikonen -->
+ <button class="hamburger">
+    <i class="bi bi-list"></i>
+  </button>
+  </div>
+  
+
+  </ul>
+  <div class="socialamedier">
+    <a href="https://www.facebook.com/bjornskonditori/?locale=sv_SE" target="_blank"><i class="bi bi-facebook" ></i></a>
+    <a href="https://www.instagram.com/bjornskonditori/" target="_blank"><i class="bi bi-instagram"></i></a>
+  </div>
+</nav> 
+<script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.navlink');
+  const icon = hamburger.querySelector('i');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    icon.classList.toggle('bi-list');
+    icon.classList.toggle('bi-x');
+  });
+</script>
+
+ <div class="cart">
+    <h2>Varukorg</h2>
+    <p>Antal varor: <span id="count">0</span></p>
+  </div>
+
+  <h1 class="kategori-bestall"> Tårtor</h1>
+
+<div class="product-grid">
+    <div class="product">
+      <img src="tarta 2.jpeg" alt="En bild på en morotstårta ovanifrån, den är rund med brun/orange färg runt och vit glasyr på toppen">
+      <p>Morotstårta</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="tarta 1.jpeg" alt="En bild på en vaniljtårta som är rund, vit och har grädde och torkade äpplebitar på toppen">
+      <p>Vaniljtårta</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="tarta 3.jpeg" alt="En vanlig grön prinsesstårta med en rosa blomma av marsipan på">
+      <p>Prinsesstårta</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+  </div>
+
+
+  <h1 class="kategori-bestall">Bakelser</h1>
+
+  <div class="product-grid">
+    <div class="product">
+      <img src="bakelse 1.jpeg" alt="Bild på en budapestbakelse med hallon, Mandelmaräng ihoprullad med vispgrädde & hallon, tre styckna på en rad">
+      <p>Budapestbakelse Hallon</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="bakelse 2.jpeg" alt="Bild på budapestbakelse med Mandelmaräng ihoprullad med vispgrädde & mandariner, tre styckna på en rad">
+      <p>Budapestbakelse</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="bakelse 3.jpeg" alt="Bild på Klassisk Prinsessbakelse, toppat med hallonsylt, vaniljkräm, vispgrädde och marsipan, tre styckna på en rad">
+      <p>Prinsessbakelse</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+  </div>
+
+  <h1 class="kategori-bestall">Konditori</h1>
+
+  <div class="product-grid">
+    <div class="product">
+      <img src="konditori 1.jpeg" alt="En bild på 6 chokladbollar, chokladbollssmet doppad i choklad & rullad i kokos">
+      <p>Chokladboll</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="konditori 2.jpeg" alt="Bild på 6 risbollar, uppvispad insida som sen rullas i puffat ris">
+      <p>Risboll</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+    <div class="product">
+      <img src="konditori 3.jpeg" alt="Fem Apelsinbiskvier med Chokladtryffel. de är orangea med lite mörk choklad på">
+      <p>Prinsesstårta</p>
+      <button>Lägg till i varukorg</button>
+    </div>
+  </div>
+
+ <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logga">
+      <img src="bjorns logga.jpg" alt="björns logotyp">
+    </div>
+
+    <div class="footer-links">
+      <a href="https://bjornskonditori.bagerikonditori.se/278-var-historia">Vår historia</a>
+      <a href="sida2.html">Beställ</a>
+      <a href="sida3.html">Kontakt</a>
+    </div>
+
+    <div class="footer-media">
+     <a href="https://www.facebook.com/bjornskonditori/?locale=sv_SE" target="_blank"><i class="bi bi-facebook" ></i></a>
+    <a href="https://www.instagram.com/bjornskonditori/" target="_blank"><i class="bi bi-instagram"></i></a>
+  </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 björns bageri. Alla rättigheter förbehållna.</p>
+  </div>
+</footer>
+
+
+</body>
+</html>
+
+
+
+
+
+
+

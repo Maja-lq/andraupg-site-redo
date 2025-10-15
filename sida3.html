@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="sv">
+    <head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tangerine&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <title>Björns Konditori</title>
+    </head>
+    <body>
+        <nav class="navbar">
+  <div class="left-side">
+    <div class="logo">
+      <a href="index.html"><img src="bjorns logga.jpg" alt="En logga till björns bageri, bakgrunden är mörkbrun med vit text med bara gemena bokstäver som stavar björns"></a>
+    </div>
+     <ul class="navlink">
+      <li><a href="https://bjornskonditori.bagerikonditori.se/278-var-historia">Vår historia</a></li>
+      <li><a href="sida2.html">Beställ</a></li>
+      <li><a href="sida3.html">Kontakt</a></li>
+       <li><a href="https://bjornskonditori.bagerikonditori.se/index.php?option=com_users&view=login&return=aHR0cHM6Ly9iam9ybnNrb25kaXRvcmkuYmFnZXJpa29uZGl0b3JpLnNlL2tvbnRv">Företagskonto</a></li>
+    </ul>
+  </div>
+      <!-- Hamburgarikonen -->
+ <button class="hamburger">
+    <i class="bi bi-list"></i>
+  </button>
+
+  </div>
+  </ul>
+  <div class="socialamedier">
+   <a href="https://www.facebook.com/bjornskonditori/?locale=sv_SE" target="_blank"><i class="bi bi-facebook" ></i></a>
+    <a href="https://www.instagram.com/bjornskonditori/" target="_blank"><i class="bi bi-instagram"></i></a>
+  </div>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.navlink');
+  const icon = hamburger.querySelector('i');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+    icon.classList.toggle('bi-list');
+    icon.classList.toggle('bi-x');
+  });
+</script>
+</nav> 
+        
+<Div class="kontaktinfo">
+    <h1>Kontakta oss!</h1>
+    <h3>Du är välkommen att kontakta oss angående specialbeställningar, frågor eller annat.</h3>
+    <p>E-post: <a href="mailto:info@bjornskonditori.se">info@bjornskonditori.se</a>
+<br>Telefon: 040-424229</p>
+<p>Företagsinfo:
+Björns Konditori i Vellinge AB
+<br>
+Järnvägsgatan 2
+235 31 VELLINGE
+<br>
+Momsregistreringsnummer: 556831-5575</p>
+<img class="breadcontact" src="bread.png" alt="Ett fint dekorativt ritat bröd för en varm känsla">
+</Div>
+
+ <footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logga">
+      <img src="bjorns logga.jpg" alt="En logga till björns bageri, bakgrunden är mörkbrun med vit text med bara gemena bokstäver som stavar björns">
+    </div>
+
+    <div class="footer-links">
+      <a href="https://bjornskonditori.bagerikonditori.se/278-var-historia">Vår historia</a>
+      <a href="sida2.html">Beställ</a>
+      <a href="sida3.html">Kontakt</a>
+    </div>
+
+    <div class="footer-media">
+       <a href="https://www.facebook.com/bjornskonditori/?locale=sv_SE" target="_blank"><i class="bi bi-facebook" ></i></a>
+    <a href="https://www.instagram.com/bjornskonditori/" target="_blank"><i class="bi bi-instagram"></i></a>
+  </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 björns bageri. Alla rättigheter förbehållna.</p>
+  </div>
+</footer>
+
+
+    </body>

@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap');
+
+body{
+    background-color: #e1be9d;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background-color: #633512;
+  color: white;
+  border-radius: 15px;
+  position: relative;
+  flex-wrap: wrap;
+}
+.logo img {
+  width: 100%;
+  max-width: 170px;
+  height: auto;
+  padding: 0;
+  margin: 0;
+}
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+.navlink {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+.navlink a {
+  text-decoration: none;
+  color: white;
+  font-family: "Poppins";
+  font-size: 20px;
+}
+.navlink a:hover {
+  color: #f1a9c1;
+}
+.socialamedier a {
+  color: white;
+  font-size: 40px;
+  padding-right: 15px;
+  text-decoration: none;
+}
+.socialamedier a:hover{
+  color: #f1a9c1;
+}
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.hamburger:active {
+  transform: scale(0.9);
+}
+.collage {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  background-color: #633512;
+  margin-top: 20px;
+  border-radius: 10px; 
+  padding: 15px;
+}
+.bildbox{
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 700px;
+  transition: transform 0.4s ease;
+}
+.bildbox img {
+  width: 100%;
+  max-width: 550px;
+  height: auto;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  border-radius: 5px;
+}
+.bildbox:hover img {
+  transform: scale(1.1);
+}
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "poppins";
+  font-size: 25px;
+  opacity: 0;
+  backdrop-filter: blur(8px); 
+  transition: opacity 0.4s ease;
+  text-align: center;
+  padding: 10px;
+}
+.bildbox:hover .overlay {
+  opacity: 1;
+}
+
+
+.Bestall{
+  text-align: center;
+  margin-top: 30px;
+}
+.Bestall a{
+  text-decoration: none;
+  font-family: "tangerine";
+  font-size: 100px;
+  font-weight: bold;
+  color: #3a1f0a;
+}
+.Bestall a:hover{
+  color: #f1a9c1;
+}
+.landing-divider {
+  border: none;
+  height: 8px;
+  background-color: #5b2e0d;
+  width: 100%;
+  margin: 20px auto;
+  border-radius: 4px;
+}
+.bread {
+  height: 85px; 
+  vertical-align: middle; 
+  margin: 0 30px 45px;
+}
+
+
+
+.slideshow-section {
+  padding: 15px;
+  border-radius: 15px; 
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 400px;
+  background-color: #633512;
+  color: white;
+  padding: 20px;
+  box-sizing: border-box;
+  flex-wrap: wrap;
+}
+.text-side {
+  margin-top: 5px;
+  margin-left: 30px;
+  flex: 1;
+  padding-right: 30px;
+}
+.text-side h2 {
+  font-family: 'Poppins';
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+.text-side p {
+  font-family: 'Poppins';
+  font-size: 20px;
+}
+.slideshow {
+  flex: 1;
+  max-width: 40%;
+  height: 400px; 
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  position: relative;
+}
+.slides {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.slides img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  animation: fade 12s infinite;
+}
+.slides img:nth-child(1) { animation-delay: 0s; }
+.slides img:nth-child(2) { animation-delay: 4s; }
+.slides img:nth-child(3) { animation-delay: 8s; }
+
+@keyframes fade {
+  0%   { opacity: 0; }
+  10%  { opacity: 1; }
+  33%  { opacity: 1; }
+  43%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+.image-row {
+  display: flex;
+  justify-content: center;   
+  align-items: flex-start;
+  gap: 40px;                 
+  flex-wrap: wrap;           
+  margin: 40px auto;
+  max-width: 1380px;        
+}
+.image-item {
+  text-align: center;
+  flex: 1 1 250px;      
+  max-width: 900px;
+}
+.image-item img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 10px;
+  border: 5px solid #633512;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease;
+}
+.image-item img:hover {
+  transform: scale(1.05);
+}
+.image-item p {
+  margin-top: 10px;
+  font-family: "poppins";
+  font-size: 19px;
+  color: #633512;
+}
+.footer {
+  background-color: #633512;
+  color: #f5e8da;
+  padding: 40px 20px 20px;
+  text-align: center;
+  border-radius: 15px;
+}
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 20px;  
+}
+.footer-logga {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.footer-logga img {
+  width: 100%;
+  max-width: 200px;
+  height: 90px;
+  margin-bottom: 10px;
+}
+.footer-links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.footer-links a {
+  color: #f5e8da;
+  text-decoration: none;
+  font-family: "poppins";
+  transition: opacity 0.3s;
+  font-size: 17px;
+}
+.footer-links a:hover {
+  color: #f1a9c1;
+}
+.footer-media a {
+  color: #f5e8da;
+  font-size: 40px;
+  margin: 0 10px;
+}
+.footer-media a:hover {
+ color: #f1a9c1;
+}
+.footer-bottom {
+  margin-top: 20px;
+  font-size: 15px;
+  border-top: 1px solid rgba(245, 232, 218, 0.3);
+  padding-top: 10px;
+}
+.kategori-bestall{
+  font-size: 30px;
+  font-family: "poppins";
+  color: #3a1f0a;
+  margin-left: 440px;
+  margin-top: 50px;
+}
+.product-grid {
+    margin-top: 30px;
+    width: 66%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 30px;
+  }
+.product {
+    background:#633512;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+  }
+.product img {
+    width: 100%;
+    border-radius: 10px;
+  }
+.product p{
+    color: white;
+    font-size: 20px;
+    font-family: "poppins";
+  }
+.product button {
+    margin-top: 20px;
+    padding: 8px 12px;
+    background-color:#7d3e11;
+    color: white;
+    border: 5px;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    font-family: "poppins";
+  }
+.product button:hover {
+    background-color: #f1a9c1;
+  }
+.cart {
+    float: right;
+    width: 30%;
+    color: 3e2723;
+    background-color:#e691af ;
+    margin-top: 125px;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 150px;
+    font-family: "poppins";
+    margin-right: 8px;
+    color: 633512;
+  }
+.kontaktinfo{
+  text-align: center;
+  color: #3a1f0a;
+  margin-top: 90px;
+}
+.kontaktinfo a{
+  color: black;
+}
+.breadcontact{
+ width: 10%;
+ height: 10%;
+ margin-bottom: 30px;
+}
+
+  @media (max-width: 798px) {
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .navbar {
+    flex-wrap: nowrap;
+    width: 93%;
+    border-radius: 15px;
+  }
+  .navlink {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #633512;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: all 0.5s ease-in-out;
+    border-radius: 0 0 10px 10px;
+  }
+  .navlink.active {
+    display: flex;
+    max-height: 400px;
+    opacity: 1;
+    margin-top: 40px;
+  }
+  .hamburger {
+    display: block;
+  }
+  .socialamedier {
+    display: none;
+  }
+  .collage {
+    display: none;
+  }
+  .slideshow-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .slideshow {
+    order: 2;
+    max-width: 100%;
+    width: 100%;
+    margin-top: 20px;
+    height: auto;
+  }
+.slideshow img{
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.text-side {
+    margin: 0;
+    order: 1;}
+.image-item{
+    border: 0px;
+    width: 200px;
+  }
+.image-item img:hover {
+    transform: none;  
+}
+.cart {
+    width: 85%;
+    margin-top: 23px;
+    border-radius: 15px;
+  }
+  .product-grid {
+    width: 100%;
+    grid-template-columns: 1fr;
+  }
+  .kategori-bestall{
+  font-size: 35px;
+  font-family: "poppins";
+  color: #3a1f0a;
+  margin: 30px;
+  text-align: center;
+}
+ .slideshow-section {
+    height: 280px;
+  }
+  .text-side h2 {
+    font-size: 26px;
+  }
+  .text-side p {
+    font-size: 16px;
+  }
+}
+
+
